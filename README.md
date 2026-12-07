@@ -20,6 +20,9 @@
   </picture>
 </p>
 
+<p align="center"><a href="https://kuroko.elvisbrevi.cl/#demo"><img src="https://raw.githubusercontent.com/elvisbrevi/kuroko/main/site/public/assets/demo-poster.jpg" width="640" alt="Watch the 24-second demo on the website: a test chat finds work no task records, then Messages, Activities, Workflows and the message style."></a><br>
+<a href="https://kuroko.elvisbrevi.cl/#demo">▶ Watch Kuroko in 24 seconds</a></p>
+
 A personal Microsoft Teams assistant written in Rust. It reads and answers **as you** (delegated Microsoft Graph OAuth, no bot) when someone writes to you directly, mentions you in a group or asks it in your personal chat. It answers only with evidence from sources you authorized for that conversation — files from Git repositories, URLs, Azure DevOps (activity and Wiki), your own Teams messages and other read-only tools — and writes with the language model you choose: Codex, Claude Code or OpenCode 2 through their installed CLIs, or the DeepSeek API, in a configurable fallback order. Code checks references, links and sensitive data; if an answer cites something that cannot be verified or contains sensitive data, it is not sent (in your personal chat you get a notice) and it stays visible in the Messages tab.
 
 Ask it, for example, which work you did in the last two weeks that no task records: it compares your commits, pull requests, pipeline runs, releases, Wiki edits and (if you authorize them) your Teams messages with your Azure DevOps work items, and answers briefly with each unregistered piece of work, its verified link and the work items where it could go. Activities keeps daily lists of your existing Azure tasks, with verified links and hours, so questions about what you did can be answered concisely from the saved record. These activity operations do not create, link or change Azure tasks.
