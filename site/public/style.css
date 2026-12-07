@@ -20,7 +20,7 @@
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 88px; overflow-x: clip; }
 body { margin: 0; font-family: var(--sans); font-size: 17px; line-height: 1.6; color: var(--text); background: var(--bg); overflow-x: clip; }
-img { max-width: 100%; height: auto; display: block; }
+img, video { max-width: 100%; height: auto; display: block; }
 a { color: var(--link); font-weight: 600; text-underline-offset: 3px; }
 h1, h2, h3 { margin: 0; font-family: var(--display); line-height: 1.12; letter-spacing: -.02em; text-wrap: balance; }
 p { margin: 0; }
@@ -97,6 +97,7 @@ code { font-family: var(--mono); font-size: .86em; background: var(--alt); borde
 /* Screenshots: a window and a phone, lifted off the page */
 .shots { display: grid; grid-template-columns: minmax(0, 2.6fr) minmax(0, 1fr); gap: 32px; align-items: start; margin-top: 64px; }
 .shots.one { grid-template-columns: minmax(0, 760px); justify-content: center; }
+.shots.demo { grid-template-columns: minmax(0, 1040px); justify-content: center; margin-top: 0; }
 .window, .phone { margin: 0; border: var(--bw) solid var(--line); background: var(--surface); box-shadow: var(--shadow-float); overflow: hidden; }
 .window { border-radius: 20px; }
 .phone { border-width: 3px; border-radius: 34px; }
